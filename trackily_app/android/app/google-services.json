@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1060845895833",
+    "project_id": "trackily-6abfe",
+    "storage_bucket": "trackily-6abfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060845895833:android:ae6c9c45cb114594847808",
+        "android_client_info": {
+          "package_name": "com.example.trackily_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1060845895833-4dpb9hdrssvfjpt9knnifeps5f3k5tfk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6KCigywcUzH4UyZ2O7SOboTVD86-DxOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1060845895833-4dpb9hdrssvfjpt9knnifeps5f3k5tfk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
